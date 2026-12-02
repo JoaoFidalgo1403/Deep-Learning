@@ -1,2 +1,0 @@
-Final test acc: 0.113
-Training time: 1 minutes and 51 seconds
